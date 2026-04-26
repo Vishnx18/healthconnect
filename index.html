@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthConnect Rural AI | Demo</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+
+<body>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Message here</div>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-logo">
+      <img src="vkp-logo.png?v=1" alt="VKP Logo" style="height: 50px; margin-right: 12px; object-fit: contain;">
+      <span>HealthConnect</span>
+    </div>
+    <div class="nav-links">
+      <a href="#hero">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#flow">App Flow</a>
+      <a href="#demo">Live Demo</a>
+      <a href="#screens">Screens</a>
+    </div>
+    <button class="nav-badge" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">
+      Try App Demo
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>HealthConnect<br><span>Rural AI</span></h1>
+        <p class="tagline">Rural Health Assistant</p>
+        <p class="hindi">ग्रामीण स्वास्थ्य सहायक</p>
+        <p>A comprehensive AI-powered mobile application designed to bridge the healthcare gap in rural India.
+          Empowering villagers with instant health screening, remote doctor consultations, and emergency services—all in
+          their native language.</p>
+
+        <div class="hero-badges">
+          <span class="badge-pill">🌐 Supports 8 Indian Languages</span>
+          <span class="badge-pill">🤖 AI Symptom Checker</span>
+          <span class="badge-pill">📹 Agora Video Consultation</span>
+        </div>
+
+        <div class="hero-cta">
+          <button class="btn-white" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">
+            Try Interactive Demo
+          </button>
+          <button class="btn-ghost" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">
+            Explore Features
+          </button>
+        </div>
+      </div>
+
+      <div class="phone-mockup">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <!-- Splash Screen Preview -->
+            <div class="screen-splash">
+              <div class="splash-logo">🏥</div>
+              <h2>HealthConnect</h2>
+              <p>Rural Health Assistant</p>
+              <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features">
+    <div class="section-inner">
+      <span class="section-label">Core Capabilities</span>
+      <h2 class="section-title">App Features</h2>
+      <p class="section-sub">Directly mapped from the HealthConnect mobile application.</p>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(245,127,23,0.1); color: #F57F17;">🤒</div>
+          <h3>AI Symptom Checker</h3>
+          <p>Powered by Gemini AI. Users report symptoms (fever, cold, pain) via voice or text and receive instant
+            triage (Safe, Moderate, Urgent).</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(21,101,192,0.1); color: #1565C0;">👨‍⚕️</div>
+          <h3>Doctor Booking</h3>
+          <p>Find nearby doctors, view availability, check wait times, and book time slots directly from the app.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(198,40,40,0.1); color: #C62828;">🚑</div>
+          <h3>One-Tap Emergency</h3>
+          <p>Immediate connection to 108 Ambulance service with a pulsing SOS button and a 3-second countdown to prevent
+            accidental calls.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(25,118,210,0.1); color: #1976D2;">📹</div>
+          <h3>Video Consultations</h3>
+          <p>High-quality remote video calls with specialized doctors, integrated with Agora RTC for low-bandwidth rural
+            networks.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(46,125,50,0.1); color: #2E7D32;">💊</div>
+          <h3>Medicine Tracker</h3>
+          <p>Track daily medication schedules (Morning, Afternoon, Night) with visual progress bars and daily dose
+            completion tracking.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(106,27,154,0.1); color: #6A1B9A;">📁</div>
+          <h3>Health Records</h3>
+          <p>Securely store and manage medical history, including prescriptions, lab reports, X-rays, and vaccination
+            records.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow Section -->
+  <section id="flow">
+    <div class="section-inner">
+      <span class="section-label">User Journey</span>
+      <h2 class="section-title">Application Flow</h2>
+      <p class="section-sub">The streamlined onboarding process designed for rural users.</p>
+
+      <div class="flow-steps">
+        <div class="flow-step">
+          <div class="flow-num">1</div>
+          <div class="fi">✨</div>
+          <h4>Splash Screen</h4>
+          <p>Brand introduction & loading</p>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">2</div>
+          <div class="fi">🗣️</div>
+          <h4>Language Selection</h4>
+          <p>Choose from 8 regional languages</p>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">3</div>
+          <div class="fi">📱</div>
+          <h4>OTP Login</h4>
+          <p>Secure phone number verification</p>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">4</div>
+          <div class="fi">🏠</div>
+          <h4>Dashboard</h4>
+          <p>Access all health services</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Demo Section -->
+  <section id="demo">
+    <div class="section-inner">
+      <span class="section-label">Interactive Experience</span>
+      <h2 class="section-title">Live App Simulator</h2>
+      <p class="section-sub">Experience the exact flow and UI of the Flutter application.</p>
+
+      <div class="demo-container">
+        <div class="demo-phone">
+          <div class="demo-frame">
+
+            <!-- Language Screen -->
+            <div class="demo-screen active" id="screen-language">
+              <div class="lang-header">
+                <div class="lang-icon">🌐</div>
+                <h3>Choose Your Language</h3>
+                <p>भाषा चुनें</p>
+              </div>
+              <div class="lang-grid">
+                <div class="lang-card" data-code="hi">
+                  <div class="flag">अ</div>
+                  <div class="native">हिन्दी</div>
+                  <div class="english">Hindi</div>
+                </div>
+                <div class="lang-card" data-code="ta">
+                  <div class="flag">அ</div>
+                  <div class="native">தமிழ்</div>
+                  <div class="english">Tamil</div>
+                </div>
+                <div class="lang-card" data-code="te">
+                  <div class="flag">అ</div>
+                  <div class="native">తెలుగు</div>
+                  <div class="english">Telugu</div>
+                </div>
+                <div class="lang-card" data-code="mr">
+                  <div class="flag">अ</div>
+                  <div class="native">मराठी</div>
+                  <div class="english">Marathi</div>
+                </div>
+                <div class="lang-card" data-code="bn">
+                  <div class="flag">অ</div>
+                  <div class="native">বাংলা</div>
+                  <div class="english">Bengali</div>
+                </div>
+                <div class="lang-card" data-code="kn">
+                  <div class="flag">ಅ</div>
+                  <div class="native">ಕನ್ನಡ</div>
+                  <div class="english">Kannada</div>
+                </div>
+                <div class="lang-card" data-code="ml">
+                  <div class="flag">അ</div>
+                  <div class="native">മലയാളം</div>
+                  <div class="english">Malayalam</div>
+                </div>
+                <div class="lang-card" data-code="en">
+                  <div class="flag">A</div>
+                  <div class="native">English</div>
+                  <div class="english">English</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Login Screen -->
+            <div class="demo-screen" id="screen-login">
+              <div class="login-header">
+                <div class="login-logo">🏥</div>
+                <h3>HealthConnect</h3>
+                <p>Rural Health Assistant</p>
+              </div>
+              <div class="login-card" style="margin-top:20px;">
+                <label class="input-label">📱 Phone Number</label>
+                <input type="text" class="phone-input" id="phone-input" placeholder="9876543210" maxlength="10">
+                <div class="otp-row" id="otp-row">
+                  <label class="input-label" style="margin-top:12px;">🔒 Enter OTP</label>
+                  <input type="text" class="otp-input" id="otp-input" placeholder="------" maxlength="6">
+                </div>
+                <button class="btn-primary" id="login-btn" disabled>Login</button>
+              </div>
+              <div class="demo-skip">
+                <a id="skip-demo">Demo Mode →</a>
+              </div>
+            </div>
+
+            <!-- Home Screen -->
+            <div class="demo-screen" id="screen-home"
+              style="padding:0; background:#F5F7FA; overflow-y:auto; overflow-x:hidden;">
+              <div class="home-header">
+                <div class="app-row">
+                  <div style="display:flex;align-items:center;gap:6px;"><span
+                      style="background:#fff;color:#1565C0;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:12px;">🏥</span>
+                    <span class="app-name">HealthConnect</span></div>
+                  <div class="lang-pill">🌐 English</div>
+                </div>
+                <div class="greeting">
+                  <div class="hi">Hello, Ramesh 👋</div>
+                  <div class="loc">📍 Chennai, TN</div>
+                </div>
+              </div>
+              <div style="padding:0 16px 20px;">
+                <div class="status-banner">
+                  <div class="status-icon">🛡️</div>
+                  <div class="status-text">
+                    <div class="status-label">Safe</div>
+                    <div class="status-sub">Last checked: Today</div>
+                  </div>
+                </div>
+                <div class="features-grid-demo">
+                  <div class="feat-card-demo" style="background:#F57F17" data-nav="symptom">
+                    <div class="ficon">🤒</div>
+                    <div class="fname">Symptoms</div>
+                  </div>
+                  <div class="feat-card-demo" style="background:#1565C0" data-nav="booking">
+                    <div class="ficon">👨‍⚕️</div>
+                    <div class="fname">Doctor</div>
+                  </div>
+                  <div class="feat-card-demo" style="background:#C62828" data-nav="emergency">
+                    <div class="ficon">🚑</div>
+                    <div class="fname">Emergency</div>
+                  </div>
+                  <div class="feat-card-demo" style="background:#1976D2" data-nav="videocall">
+                    <div class="ficon">📹</div>
+                    <div class="fname">Video Call</div>
+                  </div>
+                  <div class="feat-card-demo" style="background:#2E7D32" data-nav="medicine">
+                    <div class="ficon">💊</div>
+                    <div class="fname">Medicine</div>
+                  </div>
+                  <div class="feat-card-demo" style="background:#6A1B9A" data-nav="records">
+                    <div class="ficon">📁</div>
+                    <div class="fname">Records</div>
+                  </div>
+                </div>
+                <div class="health-tip">
+                  <div class="tip-icon">💡</div>
+                  <div>
+                    <div class="tip-title">Health Tip</div>
+                    <div class="tip-text">Drink 8 glasses of water daily and wash hands before eating.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Symptom Checker Screen -->
+            <div class="demo-screen" id="screen-symptom" style="overflow-y:auto; overflow-x:hidden;">
+              <h3 style="font-size:16px;font-weight:700;margin-bottom:12px;">Symptom Checker</h3>
+
+              <div
+                style="background:#fff;border:1.5px solid #1976D2;border-radius:12px;padding:16px;text-align:center;margin-bottom:16px;">
+                <div style="font-size:24px;color:#1976D2;margin-bottom:8px;">🎙️</div>
+                <div style="font-size:14px;font-weight:600;color:#1976D2;">Speak Now...</div>
+              </div>
+
+              <div style="font-size:13px;font-weight:700;margin-bottom:8px;">Common Symptoms</div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px;">
+                <div class="symptom-chip"
+                  style="border:1px solid #E8ECF0;border-radius:10px;padding:8px;text-align:center;font-size:12px;font-weight:600;cursor:pointer;">
+                  🤒 Fever</div>
+                <div class="symptom-chip"
+                  style="border:1px solid #E8ECF0;border-radius:10px;padding:8px;text-align:center;font-size:12px;font-weight:600;cursor:pointer;">
+                  🤧 Cold</div>
+                <div class="symptom-chip"
+                  style="border:1px solid #E8ECF0;border-radius:10px;padding:8px;text-align:center;font-size:12px;font-weight:600;cursor:pointer;">
+                  🤕 Pain</div>
+                <div class="symptom-chip"
+                  style="border:1px solid #E8ECF0;border-radius:10px;padding:8px;text-align:center;font-size:12px;font-weight:600;cursor:pointer;">
+                  🤮 Vomiting</div>
+              </div>
+
+              <input type="text" id="symptom-text" placeholder="Describe symptoms..."
+                style="width:100%;padding:10px;border:1px solid #E8ECF0;border-radius:10px;font-size:12px;margin-bottom:16px;font-family:inherit;">
+
+              <button class="btn-primary" id="check-btn" style="margin-top:0;">Check Symptoms</button>
+
+              <div id="check-loading" style="display:none;flex-direction:column;align-items:center;margin-top:20px;">
+                <div
+                  style="width:24px;height:24px;border:3px solid #f3f3f3;border-top:3px solid #1565C0;border-radius:50%;animation:spin 1s linear infinite;">
+                </div>
+                <div style="font-size:12px;color:#5A6373;margin-top:8px;">AI is analyzing...</div>
+              </div>
+
+              <div id="symptom-result"
+                style="display:none;margin-top:16px;background:rgba(245,127,23,0.1);border:1.5px solid rgba(245,127,23,0.4);border-radius:12px;padding:16px;text-align:center;">
+                <div style="font-size:32px;color:#F57F17;">⚠️</div>
+                <div style="font-size:16px;font-weight:800;color:#F57F17;margin:4px 0;">Moderate</div>
+                <div style="font-size:12px;color:#5A6373;margin-bottom:12px;">Based on your symptoms, you might have a
+                  viral infection. Please rest and stay hydrated.</div>
+                <button class="btn-primary" style="background:#F57F17;padding:8px;"
+                  onclick="showScreen('booking')">👨‍⚕️ Book Doctor</button>
+              </div>
+
+              <style>
+                .chip-selected {
+                  background: rgba(245, 127, 23, 0.15);
+                  border-color: #F57F17 !important;
+                  color: #F57F17;
+                }
+
+                @keyframes spin {
+                  0% {
+                    transform: rotate(0deg);
+                  }
+
+                  100% {
+                    transform: rotate(360deg);
+                  }
+                }
+              </style>
+            </div>
+
+            <!-- Doctor Booking Screen -->
+            <div class="demo-screen" id="screen-booking"
+              style="background:#F5F7FA;padding:0;overflow-y:auto;overflow-x:hidden;">
+              <div
+                style="background:#fff;padding:12px 16px;border-bottom:1px solid #E8ECF0;display:flex;justify-content:space-between;align-items:center;">
+                <div style="font-size:14px;font-weight:700;">👨‍⚕️ Doctors</div>
+                <div style="font-size:11px;color:#2E7D32;font-weight:600;">3 Available</div>
+              </div>
+              <div style="padding:16px;">
+                <!-- Doc 1 -->
+                <div class="doc-row"
+                  style="background:#fff;border-radius:12px;padding:12px;border:1px solid #E8ECF0;margin-bottom:12px;cursor:pointer;">
+                  <div style="display:flex;gap:12px;align-items:center;">
+                    <div
+                      style="width:40px;height:40px;border-radius:50%;background:#1565C0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;">
+                      PS</div>
+                    <div style="flex:1;">
+                      <div class="doc-name" style="font-size:13px;font-weight:700;">Dr. Priya Sharma</div>
+                      <div style="font-size:11px;color:#5A6373;">General Physician</div>
+                      <div style="font-size:10px;color:#9AA0AB;margin-top:2px;">📍 1.2 km away • ⭐ 4.8</div>
+                    </div>
+                    <div style="width:8px;height:8px;background:#2E7D32;border-radius:50%;"></div>
+                  </div>
+                </div>
+                <div class="slots-panel"
+                  style="display:none;background:#f9fafb;padding:12px;border-radius:0 0 12px 12px;margin-top:-16px;border:1px solid #E8ECF0;border-top:none;margin-bottom:12px;">
+                  <div style="font-size:11px;color:#1565C0;font-weight:700;margin-bottom:8px;">3 slots available</div>
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+                    <div class="slot-chip"
+                      style="border:1px solid #E8ECF0;padding:6px 10px;border-radius:6px;font-size:11px;background:#fff;cursor:pointer;">
+                      9:00 AM</div>
+                    <div class="slot-chip"
+                      style="border:1px solid #E8ECF0;padding:6px 10px;border-radius:6px;font-size:11px;background:#fff;cursor:pointer;">
+                      2:00 PM</div>
+                    <div class="slot-chip"
+                      style="border:1px solid #E8ECF0;padding:6px 10px;border-radius:6px;font-size:11px;background:#fff;cursor:pointer;">
+                      4:30 PM</div>
+                  </div>
+                  <button class="btn-primary book-btn" style="padding:8px;margin-top:0;" disabled>Book
+                    Appointment</button>
+                </div>
+
+                <!-- Doc 2 -->
+                <div class="doc-row"
+                  style="background:#fff;border-radius:12px;padding:12px;border:1px solid #E8ECF0;margin-bottom:12px;cursor:pointer;">
+                  <div style="display:flex;gap:12px;align-items:center;">
+                    <div
+                      style="width:40px;height:40px;border-radius:50%;background:#00695C;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;">
+                      AK</div>
+                    <div style="flex:1;">
+                      <div class="doc-name" style="font-size:13px;font-weight:700;">Dr. Amit Kumar</div>
+                      <div style="font-size:11px;color:#5A6373;">Paediatrician</div>
+                      <div style="font-size:10px;color:#9AA0AB;margin-top:2px;">📍 3.5 km away • ⭐ 4.6</div>
+                    </div>
+                    <div style="width:8px;height:8px;background:#2E7D32;border-radius:50%;"></div>
+                  </div>
+                </div>
+                <div class="slots-panel"
+                  style="display:none;background:#f9fafb;padding:12px;border-radius:0 0 12px 12px;margin-top:-16px;border:1px solid #E8ECF0;border-top:none;margin-bottom:12px;">
+                  <div style="font-size:11px;color:#1565C0;font-weight:700;margin-bottom:8px;">2 slots available</div>
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+                    <div class="slot-chip"
+                      style="border:1px solid #E8ECF0;padding:6px 10px;border-radius:6px;font-size:11px;background:#fff;cursor:pointer;">
+                      9:30 AM</div>
+                    <div class="slot-chip"
+                      style="border:1px solid #E8ECF0;padding:6px 10px;border-radius:6px;font-size:11px;background:#fff;cursor:pointer;">
+                      11:00 AM</div>
+                  </div>
+                  <button class="btn-primary book-btn" style="padding:8px;margin-top:0;" disabled>Book
+                    Appointment</button>
+                </div>
+
+                <style>
+                  .slot-selected {
+                    background: #1565C0 !important;
+                    color: #fff;
+                    border-color: #1565C0 !important;
+                  }
+
+                  .doc-row.expanded {
+                    border-radius: 12px 12px 0 0;
+                    border-bottom-color: transparent;
+                  }
+                </style>
+              </div>
+            </div>
+
+            <!-- Emergency Screen -->
+            <div class="demo-screen" id="screen-emergency" style="background:#B71C1C;padding:24px 16px;">
+              <div
+                style="display:flex;align-items:center;gap:8px;color:#fff;margin-bottom:32px;font-weight:800;letter-spacing:1px;">
+                <span onclick="showScreen('home')" style="cursor:pointer;">◀</span> EMERGENCY
+              </div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 0;">
+                <div id="sos-btn"
+                  style="width:120px;height:120px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 32px rgba(0,0,0,0.3), 0 0 0 10px rgba(255,255,255,0.15);cursor:pointer;text-align:center;flex-direction:column;">
+                  <span style="font-size:40px;">🚑</span>
+                </div>
+                <div id="sos-label" style="color:#fff;font-size:15px;font-weight:700;margin-top:24px;text-align:center;">TAP to call 108 Ambulance</div>
+                <div id="sos-sub" style="color:rgba(255,255,255,0.7);font-size:11px;margin-top:4px;">One tap — instant help</div>
+                
+                <div style="display:grid;grid-template-columns:repeat(3, 1fr);gap:12px;width:100%;margin-top:32px;">
+                  <div onclick="showToast('Calling 100...')" style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:12px;padding:12px 4px;text-align:center;cursor:pointer;">
+                    <div style="font-size:20px;">🚔</div>
+                    <div style="color:#fff;font-size:13px;font-weight:800;margin-top:4px;">100</div>
+                    <div style="color:rgba(255,255,255,0.6);font-size:9px;">Police</div>
+                  </div>
+                  <div onclick="showToast('Calling 112...')" style="background:rgba(255,255,255,0.2);border:1.5px solid #fff;border-radius:12px;padding:12px 4px;text-align:center;cursor:pointer;">
+                    <div style="font-size:20px;">🆘</div>
+                    <div style="color:#fff;font-size:13px;font-weight:800;margin-top:4px;">112</div>
+                    <div style="color:rgba(255,255,255,0.6);font-size:9px;">SOS</div>
+                  </div>
+                  <div onclick="showToast('Calling 101...')" style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:12px;padding:12px 4px;text-align:center;cursor:pointer;">
+                    <div style="font-size:20px;">🚒</div>
+                    <div style="color:#fff;font-size:13px;font-weight:800;margin-top:4px;">101</div>
+                    <div style="color:rgba(255,255,255,0.6);font-size:9px;">Fire</div>
+                  </div>
+                </div>
+
+                <button id="cancel-call"
+                  style="display:none;background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.4);border-radius:20px;color:#fff;padding:8px 24px;margin-top:24px;cursor:pointer;">Cancel</button>
+              </div>
+
+              <!-- Emergency Modal -->
+              <div id="called-dialog"
+                style="display:none;position:absolute;inset:0;background:rgba(0,0,0,0.6);align-items:center;justify-content:center;padding:20px;">
+                <div style="background:#2E7D32;border-radius:16px;padding:24px;text-align:center;width:100%;">
+                  <div style="font-size:48px;color:#fff;margin-bottom:12px;">✅</div>
+                  <div style="color:#fff;font-size:18px;font-weight:800;">Ambulance Called!</div>
+                  <div style="color:rgba(255,255,255,0.8);font-size:12px;margin:8px 0 20px;line-height:1.5;">108 — ETA:
+                    ~12 minutes<br>Stay calm. Help is on the way.</div>
+                  <button id="called-back"
+                    style="background:#fff;color:#2E7D32;border:none;padding:12px;width:100%;border-radius:8px;font-weight:700;cursor:pointer;">Back
+                    to Home</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Medicine Screen -->
+            <div class="demo-screen" id="screen-medicine"
+              style="background:#F5F7FA;padding:0;overflow-y:auto;overflow-x:hidden;">
+              <div style="background:#1565C0;padding:20px 16px;color:#fff;">
+                <div style="font-size:16px;font-weight:700;margin-bottom:16px;display:flex;align-items:center;gap:8px;">
+                  <span onclick="showScreen('home')" style="cursor:pointer;">◀</span> Medicine</div>
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <div>
+                    <div style="font-size:11px;color:rgba(255,255,255,0.7);">Today's Progress</div>
+                    <div id="med-progress-label" style="font-size:18px;font-weight:700;">0 / 6 doses</div>
+                  </div>
+                  <div
+                    style="position:relative;width:40px;height:40px;border-radius:50%;border:4px solid rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;">
+                    <div id="med-circle" style="font-size:10px;font-weight:700;">0%</div>
+                  </div>
+                </div>
+                <div
+                  style="height:4px;background:rgba(255,255,255,0.2);border-radius:2px;margin-top:12px;overflow:hidden;">
+                  <div id="med-progress-bar" style="height:100%;width:0%;background:#fff;transition:width 0.3s;"></div>
+                </div>
+              </div>
+
+              <div style="padding:16px;">
+                <!-- Med 1 -->
+                <div
+                  style="background:#fff;border-radius:12px;padding:16px;border:1px solid #E8ECF0;margin-bottom:12px;">
+                  <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
+                    <div
+                      style="width:36px;height:36px;background:rgba(21,101,192,0.1);color:#1565C0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;">
+                      💊</div>
+                    <div>
+                      <div style="font-size:14px;font-weight:700;">Paracetamol</div>
+                      <div style="font-size:11px;color:#5A6373;">500mg</div>
+                    </div>
+                  </div>
+                  <div style="display:flex;gap:8px;">
+                    <div class="dose-chip"
+                      style="background:#f9fafb;border:1px solid #E8ECF0;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:600;display:flex;align-items:center;gap:4px;cursor:pointer;">
+                      <span style="color:#F57F17">🌅</span> Morning
+                    </div>
+                    <div class="dose-chip"
+                      style="background:#f9fafb;border:1px solid #E8ECF0;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:600;display:flex;align-items:center;gap:4px;cursor:pointer;">
+                      <span style="color:#283593">🌙</span> Night
+                    </div>
+                  </div>
+                </div>
+                <!-- Med 2 -->
+                <div
+                  style="background:#fff;border-radius:12px;padding:16px;border:1px solid #E8ECF0;margin-bottom:12px;">
+                  <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
+                    <div
+                      style="width:36px;height:36px;background:rgba(21,101,192,0.1);color:#1565C0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;">
+                      💊</div>
+                    <div>
+                      <div style="font-size:14px;font-weight:700;">Amoxicillin</div>
+                      <div style="font-size:11px;color:#5A6373;">250mg</div>
+                    </div>
+                  </div>
+                  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                    <div class="dose-chip"
+                      style="background:#f9fafb;border:1px solid #E8ECF0;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:600;display:flex;align-items:center;gap:4px;cursor:pointer;">
+                      <span style="color:#F57F17">🌅</span> Morning
+                    </div>
+                    <div class="dose-chip"
+                      style="background:#f9fafb;border:1px solid #E8ECF0;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:600;display:flex;align-items:center;gap:4px;cursor:pointer;">
+                      <span style="color:#F57F17">☀️</span> Noon
+                    </div>
+                    <div class="dose-chip"
+                      style="background:#f9fafb;border:1px solid #E8ECF0;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:600;display:flex;align-items:center;gap:4px;cursor:pointer;">
+                      <span style="color:#283593">🌙</span> Night
+                    </div>
+                  </div>
+                </div>
+                <!-- Med 3 -->
+                <div
+                  style="background:#fff;border-radius:12px;padding:16px;border:1px solid #E8ECF0;margin-bottom:12px;">
+                  <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
+                    <div
+                      style="width:36px;height:36px;background:rgba(21,101,192,0.1);color:#1565C0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;">
+                      💊</div>
+                    <div>
+                      <div style="font-size:14px;font-weight:700;">Vitamin D3</div>
+                      <div style="font-size:11px;color:#5A6373;">1000 IU</div>
+                    </div>
+                  </div>
+                  <div style="display:flex;gap:8px;">
+                    <div class="dose-chip"
+                      style="background:#f9fafb;border:1px solid #E8ECF0;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:600;display:flex;align-items:center;gap:4px;cursor:pointer;">
+                      <span style="color:#F57F17">🌅</span> Morning
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <style>
+                .dose-taken {
+                  background: rgba(46, 125, 50, 0.15) !important;
+                  border-color: #2E7D32 !important;
+                  color: #2E7D32;
+                }
+              </style>
+            </div>
+
+            <!-- Video Call Screen -->
+            <div class="demo-screen" id="screen-videocall"
+              style="background:#F5F7FA;padding:0;overflow-y:auto;overflow-x:hidden;">
+              <div
+                style="background:#fff;padding:12px 16px;border-bottom:1px solid #E8ECF0;display:flex;justify-content:space-between;align-items:center;">
+                <div style="font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px;"><span
+                    onclick="showScreen('home')" style="cursor:pointer;">◀</span> Video Call</div>
+              </div>
+              <div style="background:rgba(21,101,192,0.06);padding:12px 16px;display:flex;gap:10px;align-items:center;">
+                <div style="font-size:24px;color:#1565C0;">📹</div>
+                <div style="flex:1;">
+                  <div style="font-size:12px;font-weight:700;">Video Consultation</div>
+                  <div style="font-size:10px;color:#2E7D32;font-weight:600;">3 doctors online now</div>
+                </div>
+                <div
+                  style="background:rgba(46,125,50,0.1);border:1px solid rgba(46,125,50,0.4);border-radius:8px;padding:4px 8px;font-size:9px;font-weight:800;color:#2E7D32;">
+                  ● LIVE</div>
+              </div>
+              <div style="padding:16px;">
+                <!-- Doc 1 -->
+                <div
+                  style="background:#fff;border-radius:12px;padding:12px;border:1px solid #E8ECF0;margin-bottom:12px;display:flex;gap:12px;align-items:center;">
+                  <div style="position:relative;">
+                    <div
+                      style="width:44px;height:44px;border-radius:50%;background:#1565C0;border:2px solid #2E7D32;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;">
+                      MS</div>
+                    <div
+                      style="position:absolute;bottom:0;right:0;width:12px;height:12px;background:#2E7D32;border:2px solid #fff;border-radius:50%;">
+                    </div>
+                  </div>
+                  <div style="flex:1;">
+                    <div style="font-size:13px;font-weight:700;">Dr. Meera Singh</div>
+                    <div style="font-size:11px;color:#5A6373;">General Physician</div>
+                    <div style="font-size:10px;color:#2E7D32;font-weight:600;margin-top:2px;">Wait: &lt; 2 min</div>
+                  </div>
+                  <button class="join-btn" data-name="Dr. Meera Singh"
+                    style="background:#1565C0;color:#fff;border:none;border-radius:8px;padding:8px 12px;font-size:11px;font-weight:700;cursor:pointer;">Join</button>
+                </div>
+                <!-- Doc 2 -->
+                <div
+                  style="background:#fff;border-radius:12px;padding:12px;border:1px solid #E8ECF0;margin-bottom:12px;display:flex;gap:12px;align-items:center;">
+                  <div style="position:relative;">
+                    <div
+                      style="width:44px;height:44px;border-radius:50%;background:#00695C;border:2px solid #2E7D32;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;">
+                      RV</div>
+                    <div
+                      style="position:absolute;bottom:0;right:0;width:12px;height:12px;background:#2E7D32;border:2px solid #fff;border-radius:50%;">
+                    </div>
+                  </div>
+                  <div style="flex:1;">
+                    <div style="font-size:13px;font-weight:700;">Dr. Ravi Verma</div>
+                    <div style="font-size:11px;color:#5A6373;">Pediatrician</div>
+                    <div style="font-size:10px;color:#2E7D32;font-weight:600;margin-top:2px;">Wait: &lt; 5 min</div>
+                  </div>
+                  <button class="join-btn" data-name="Dr. Ravi Verma"
+                    style="background:#1565C0;color:#fff;border:none;border-radius:8px;padding:8px 12px;font-size:11px;font-weight:700;cursor:pointer;">Join</button>
+                </div>
+                <!-- Doc 3 Offline -->
+                <div
+                  style="background:#fff;border-radius:12px;padding:12px;border:1px solid #E8ECF0;margin-bottom:12px;display:flex;gap:12px;align-items:center;opacity:0.7;">
+                  <div style="position:relative;">
+                    <div
+                      style="width:44px;height:44px;border-radius:50%;background:#880E4F;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;">
+                      AR</div>
+                  </div>
+                  <div style="flex:1;">
+                    <div style="font-size:13px;font-weight:700;">Dr. Anita Roy</div>
+                    <div style="font-size:11px;color:#5A6373;">Dermatologist</div>
+                  </div>
+                  <button
+                    style="background:#E8ECF0;color:#9AA0AB;border:none;border-radius:8px;padding:8px 12px;font-size:11px;font-weight:700;">Offline</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Health Records Screen -->
+            <div class="demo-screen" id="screen-records"
+              style="background:#F5F7FA;padding:0;overflow-y:auto;overflow-x:hidden;">
+              <div
+                style="background:#fff;padding:12px 16px;border-bottom:1px solid #E8ECF0;display:flex;justify-content:space-between;align-items:center;">
+                <div style="font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px;"><span
+                    onclick="showScreen('home')" style="cursor:pointer;">◀</span> Health Records</div>
+                <div style="color:#1565C0;font-size:18px;">+</div>
+              </div>
+              <div style="padding:16px;">
+                <div style="display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none;">
+                  <div class="filter-chip filter-active"
+                    style="background:#1565C0;color:#fff;padding:6px 12px;border-radius:16px;font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;">
+                    All</div>
+                  <div class="filter-chip"
+                    style="background:#fff;border:1px solid #E8ECF0;color:#5A6373;padding:6px 12px;border-radius:16px;font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;">
+                    Prescription</div>
+                  <div class="filter-chip"
+                    style="background:#fff;border:1px solid #E8ECF0;color:#5A6373;padding:6px 12px;border-radius:16px;font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;">
+                    Lab Report</div>
+                  <div class="filter-chip"
+                    style="background:#fff;border:1px solid #E8ECF0;color:#5A6373;padding:6px 12px;border-radius:16px;font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;">
+                    Vaccination</div>
+                </div>
+
+                <!-- Rec 1 -->
+                <div
+                  style="background:#fff;border-radius:12px;padding:12px;border:1px solid #E8ECF0;margin-bottom:12px;display:flex;gap:12px;align-items:center;">
+                  <div
+                    style="width:40px;height:40px;border-radius:50%;background:rgba(198,40,40,0.1);color:#C62828;display:flex;align-items:center;justify-content:center;font-size:18px;">
+                    🩸</div>
+                  <div style="flex:1;">
+                    <div style="font-size:13px;font-weight:700;">Blood Test Report</div>
+                    <div style="font-size:10px;color:#5A6373;">Dr. Priya Sharma</div>
+                  </div>
+                  <div style="text-align:right;">
+                    <div
+                      style="font-size:9px;background:rgba(198,40,40,0.1);color:#C62828;padding:4px 6px;border-radius:6px;font-weight:700;display:inline-block;margin-bottom:4px;">
+                      Blood Test</div>
+                    <div style="font-size:9px;color:#9AA0AB;">20 Apr 2026</div>
+                  </div>
+                </div>
+                <!-- Rec 2 -->
+                <div
+                  style="background:#fff;border-radius:12px;padding:12px;border:1px solid #E8ECF0;margin-bottom:12px;display:flex;gap:12px;align-items:center;">
+                  <div
+                    style="width:40px;height:40px;border-radius:50%;background:rgba(46,125,50,0.1);color:#2E7D32;display:flex;align-items:center;justify-content:center;font-size:18px;">
+                    💉</div>
+                  <div style="flex:1;">
+                    <div style="font-size:13px;font-weight:700;">Vaccination — Typhoid</div>
+                    <div style="font-size:10px;color:#5A6373;">PHC Chennai</div>
+                  </div>
+                  <div style="text-align:right;">
+                    <div
+                      style="font-size:9px;background:rgba(46,125,50,0.1);color:#2E7D32;padding:4px 6px;border-radius:6px;font-weight:700;display:inline-block;margin-bottom:4px;">
+                      Vaccine</div>
+                    <div style="font-size:9px;color:#9AA0AB;">15 Apr 2026</div>
+                  </div>
+                </div>
+                <!-- Rec 3 -->
+                <div
+                  style="background:#fff;border-radius:12px;padding:12px;border:1px solid #E8ECF0;margin-bottom:12px;display:flex;gap:12px;align-items:center;">
+                  <div
+                    style="width:40px;height:40px;border-radius:50%;background:rgba(21,101,192,0.1);color:#1565C0;display:flex;align-items:center;justify-content:center;font-size:18px;">
+                    📄</div>
+                  <div style="flex:1;">
+                    <div style="font-size:13px;font-weight:700;">Prescription</div>
+                    <div style="font-size:10px;color:#5A6373;">Dr. Amit Kumar</div>
+                  </div>
+                  <div style="text-align:right;">
+                    <div
+                      style="font-size:9px;background:rgba(21,101,192,0.1);color:#1565C0;padding:4px 6px;border-radius:6px;font-weight:700;display:inline-block;margin-bottom:4px;">
+                      Prescription</div>
+                    <div style="font-size:9px;color:#9AA0AB;">10 Apr 2026</div>
+                  </div>
+                </div>
+              </div>
+              <style>
+                .filter-active {
+                  background: #1565C0 !important;
+                  color: #fff !important;
+                  border-color: #1565C0 !important;
+                }
+              </style>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="demo-controls">
+          <h3>Try the interface</h3>
+          <p>Select a screen below to view it on the device simulator. Interact with the device to see how the app
+            functions.</p>
+
+          <div class="screen-btns">
+            <div class="screen-btn active-btn" data-screen="language">
+              <div class="sb-icon">🌐</div>
+              <div>
+                <div class="sb-name">Language Selection</div>
+                <div class="sb-desc">Choose regional language (8 supported)</div>
+              </div>
+            </div>
+            <div class="screen-btn" data-screen="login">
+              <div class="sb-icon">📱</div>
+              <div>
+                <div class="sb-name">OTP Authentication</div>
+                <div class="sb-desc">Secure phone number login</div>
+              </div>
+            </div>
+            <div class="screen-btn" data-screen="home">
+              <div class="sb-icon">🏠</div>
+              <div>
+                <div class="sb-name">Main Dashboard</div>
+                <div class="sb-desc">Central hub for all features</div>
+              </div>
+            </div>
+            <div class="screen-btn" data-screen="symptom">
+              <div class="sb-icon">🤒</div>
+              <div>
+                <div class="sb-name">AI Symptom Checker</div>
+                <div class="sb-desc">Test the Gemini AI triage analysis</div>
+              </div>
+            </div>
+            <div class="screen-btn" data-screen="booking">
+              <div class="sb-icon">👨‍⚕️</div>
+              <div>
+                <div class="sb-name">Doctor Booking</div>
+                <div class="sb-desc">Find doctors and book slots</div>
+              </div>
+            </div>
+            <div class="screen-btn" data-screen="emergency">
+              <div class="sb-icon">🚑</div>
+              <div>
+                <div class="sb-name">Emergency Call</div>
+                <div class="sb-desc">Test the 3-second SOS countdown</div>
+              </div>
+            </div>
+            <div class="screen-btn" data-screen="videocall">
+              <div class="sb-icon">📹</div>
+              <div>
+                <div class="sb-name">Video Call (Agora)</div>
+                <div class="sb-desc">Connect with online doctors</div>
+              </div>
+            </div>
+            <div class="screen-btn" data-screen="medicine">
+              <div class="sb-icon">💊</div>
+              <div>
+                <div class="sb-name">Medicine Tracker</div>
+                <div class="sb-desc">Check off daily doses</div>
+              </div>
+            </div>
+            <div class="screen-btn" data-screen="records">
+              <div class="sb-icon">📁</div>
+              <div>
+                <div class="sb-name">Health Records</div>
+                <div class="sb-desc">View and filter medical documents</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screens Gallery Section -->
+  <section id="screens">
+    <div class="section-inner">
+      <span class="section-label">Gallery</span>
+      <h2 class="section-title">App Screens</h2>
+      <p class="section-sub">A static overview of the key interfaces.</p>
+
+      <div class="screens-grid">
+        <div class="screen-card">
+          <div class="screen-top">
+            <div class="scr-icon" style="background: rgba(21,101,192,0.1); color: #1565C0;">🏠</div>
+            <div>
+              <h4>Home Dashboard</h4>
+              <p>Quick access to all tools.</p>
+            </div>
+          </div>
+          <div class="screen-preview" style="height: 240px; background: #fff;">
+            <div class="prev-home-header">
+              <div class="app-row"><span>🏥 HealthConnect</span><span>🌐 Eng</span></div>
+              <div class="gr">Hello, Ramesh 👋</div>
+              <div class="lc">📍 Chennai, TN</div>
+            </div>
+            <div class="prev-grid">
+              <div class="prev-tile" style="background:#F57F17"><span class="pi">🤒</span>Symptoms</div>
+              <div class="prev-tile" style="background:#1565C0"><span class="pi">👨‍⚕️</span>Doctor</div>
+              <div class="prev-tile" style="background:#C62828"><span class="pi">🚑</span>Emergency</div>
+              <div class="prev-tile" style="background:#1976D2"><span class="pi">📹</span>Video Call</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="screen-card">
+          <div class="screen-top">
+            <div class="scr-icon" style="background: rgba(46,125,50,0.1); color: #2E7D32;">👨‍⚕️</div>
+            <div>
+              <h4>Doctor Booking</h4>
+              <p>Find & book appointments.</p>
+            </div>
+          </div>
+          <div class="screen-preview" style="height: 240px; background: #F5F7FA;">
+            <div style="background:#fff;padding:10px;font-size:12px;font-weight:700;border-bottom:1px solid #E8ECF0;">
+              👨‍⚕️ Doctors</div>
+            <div class="prev-booking">
+              <div class="prev-doc">
+                <div class="av" style="background:#1565C0;">PS</div>
+                <div class="info">
+                  <div class="dn">Dr. Priya Sharma</div>
+                  <div class="sp">General Physician</div>
+                  <div class="km">1.2 km away</div>
+                </div>
+                <div class="avail-dot on"></div>
+              </div>
+              <div class="prev-doc">
+                <div class="av" style="background:#00695C;">AK</div>
+                <div class="info">
+                  <div class="dn">Dr. Amit Kumar</div>
+                  <div class="sp">Paediatrician</div>
+                  <div class="km">3.5 km away</div>
+                </div>
+                <div class="avail-dot on"></div>
+              </div>
+              <div class="prev-doc">
+                <div class="av" style="background:#880E4F;">SD</div>
+                <div class="info">
+                  <div class="dn">Dr. Sunita Devi</div>
+                  <div class="sp">Gynaecologist</div>
+                  <div class="km">2.1 km away</div>
+                </div>
+                <div class="avail-dot off"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="screen-card">
+          <div class="screen-top">
+            <div class="scr-icon" style="background: rgba(198,40,40,0.1); color: #C62828;">🚑</div>
+            <div>
+              <h4>Emergency SOS</h4>
+              <p>One-tap ambulance dispatch.</p>
+            </div>
+          </div>
+          <div class="screen-preview" style="height: 240px;">
+            <div class="prev-emergency">
+              <div class="sos-btn">🚑</div>
+              <p>TAP to call 108 Ambulance</p>
+              <div class="actions">
+                <div class="act-btn">Police 100</div>
+                <div class="act-btn">Fire 101</div>
+                <div class="act-btn">Help 112</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Languages Section -->
+  <section id="languages">
+    <div class="section-inner text-center">
+      <span class="section-label">Localization</span>
+      <h2 class="section-title">Built for Rural India</h2>
+      <p class="section-sub">Full application support for 8 regional languages.</p>
+
+      <div class="languages-grid">
+        <div class="lang-item">
+          <div class="flag">अ</div>
+          <div class="native">हिन्दी</div>
+          <div class="english">Hindi</div>
+        </div>
+        <div class="lang-item">
+          <div class="flag">அ</div>
+          <div class="native">தமிழ்</div>
+          <div class="english">Tamil</div>
+        </div>
+        <div class="lang-item">
+          <div class="flag">అ</div>
+          <div class="native">తెలుగు</div>
+          <div class="english">Telugu</div>
+        </div>
+        <div class="lang-item">
+          <div class="flag">ಅ</div>
+          <div class="native">ಕನ್ನಡ</div>
+          <div class="english">Kannada</div>
+        </div>
+        <div class="lang-item">
+          <div class="flag">অ</div>
+          <div class="native">বাংলা</div>
+          <div class="english">Bengali</div>
+        </div>
+        <div class="lang-item">
+          <div class="flag">अ</div>
+          <div class="native">मराठी</div>
+          <div class="english">Marathi</div>
+        </div>
+        <div class="lang-item">
+          <div class="flag">અ</div>
+          <div class="native">ગુજરાતી</div>
+          <div class="english">Gujarati</div>
+        </div>
+        <div class="lang-item">
+          <div class="flag">A</div>
+          <div class="native">English</div>
+          <div class="english">English</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">🏥 HealthConnect Rural AI</div>
+    <p>A transformative mobile application bringing AI-powered healthcare diagnostics, remote consultations, and
+      emergency services directly to rural communities.</p>
+
+    <div class="footer-divider"></div>
+    <div class="made-by-vkp">
+      <span class="made-by-label">Proudly developed by</span>
+      <div class="vkp-brand">
+        <img src="vkp-logo.png?v=1" alt="VKP Group Logo" class="vkp-logo">
+        <div class="vkp-text">
+          <span class="vkp-name">VKP GROUP</span>
+          <span class="vkp-tagline">ONE VISION. EVERY DOMAIN, LIMITLESS IMPACT.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
